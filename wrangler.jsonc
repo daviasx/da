@@ -1,0 +1,14 @@
+{
+  "name": "botcapcha",
+  "compatibility_date": "2026-01-14",
+  "assets": {
+    "directory": ".",
+    "exclude": [
+      "node_modules/**",
+      "package.json",
+      "package-lock.json",
+      "wrangler.jsonc"
+    ]
+  }
+}
+
